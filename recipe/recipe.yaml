@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - fastapi-core
-    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-api >=0.15.0,<0.17.0
     - jupyverse-auth >=0.2.0,<0.3.0
     - pycrdt
     - pydantic
